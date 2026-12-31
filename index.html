@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>surat untuk kamu 💌</title>
+
+    <style>
+        body {
+            background: #ffe4ec;
+            font-family: Georgia, serif;
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        .container {
+            background: #fffafa;
+            max-width: 350px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 25px;
+            box-shadow: 0 5px 20px #eab3c5;
+        }
+
+        h1 {
+            color: #e75480;
+        }
+
+        .foto {
+            width: 180px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 20px;
+            border: 4px solid pink;
+            margin: 15px;
+        }
+
+        p {
+            color: #79515e;
+            line-height: 1.8;
+        }
+
+        button {
+            background: #e8799d;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            font-size: 16px;
+        }
+
+        #isiSurat {
+            display: none;
+        }
+
+        .hati {
+            color: #f080a0;
+            font-size: 25px;
+            animation: naik 2s infinite alternate;
+        }
+
+        @keyframes naik {
+            from { transform: translateY(0); }
+            to { transform: translateY(-10px); }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="hati">♡ ♥ ♡</div>
+
+    <h1>for someone special 💌</h1>
+
+    <p>ada surat kecil untuk kamu...</p>
+
+    <button onclick="bukaSurat()">
+        buka surat 💗
+    </button>
+
+    <div id="isiSurat">
+
+        <h2>Dear You 😘</h2>
+
+        <img src="...dia.documents/tree/image%3A"
+     width="200"
+     class="foto">
+
+        <p>
+            hi sayangku,
+          gantengku,
+          cintaku,
+          bebebku,
+          duniaku,
+          kamu ga kangen
+          orang imut ini kah? mau dong dikangenin
+        </p>
+
+        <p>
+            aku masih banyak kurangnya dalam menunjukkan cinta, tapi aku selalu mejadikanmu satu satunya bukan salah satunya.
+        </p>
+
+        <p>
+            kalo dilangit ada bintang, yaudah dihatiku ada kamu
+        </p>
+
+        <h2>with love 😻</h2>
+
+        <div class="hati">💕 💗 💕</div>
+
+    </div>
+
+</div>
+
+<script>
+    function bukaSurat() {
+        document.getElementById("isiSurat").style.display = "block";
+    }
+</script>
+
+</body>
+</html>
